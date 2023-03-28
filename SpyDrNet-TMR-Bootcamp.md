@@ -12,6 +12,6 @@ Details of anything and everything in SpyDrNet and SpyDrNet TMR
 
 * Look at the [tutorial](https://byuccl.github.io/spydrnet-tmr/docs/stable/tutorial.html)
 
-* Work through the [TMR Walkthrough](file:///home/emonlux/sdn-tmr/docs/_build/html/walkthrough/index.html)
+* Work through the [TMR Walkthrough](https://byuccl.github.io/spydrnet-tmr/docs/stable/walkthrough/index.html)
 
 
