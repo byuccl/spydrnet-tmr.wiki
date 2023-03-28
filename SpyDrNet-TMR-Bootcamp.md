@@ -5,7 +5,7 @@ FPGA background (structure, netlists)
 Our Solution
 SpyDrNet (high level overview)
 SpyDrNet TMR (high level overview)
-In Depth
+In Depth - 
 Details of anything and everything in SpyDrNet and SpyDrNet TMR
 
 **To get started**
