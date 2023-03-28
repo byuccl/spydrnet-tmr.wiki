@@ -8,7 +8,7 @@ SpyDrNet TMR (high level overview)
 In Depth
 Details of anything and everything in SpyDrNet and SpyDrNet TMR
 
-** To get started
+**To get started**
 
 * Look at the [tutorial](https://byuccl.github.io/spydrnet-tmr/docs/stable/tutorial.html)
 
