@@ -15,18 +15,14 @@ Motivation/Background of project
 radiation causing faults. Solution: TMR
 
 FPGA background (structure, netlists)
-This presentation was made to demonstrate the uses of SpyDrNet and focuses specifically on SpyDrNet TMR.
-[Spydrnet TMR.pdf](https://github.com/byuccl/spydrnet-tmr/files/11276168/Powerpoint.Spydrnet.TMR.pdf)
-
-A version that focuses on SpyDrNet as a whole can be found here [SpyDrNet.pdf](https://github.com/byuccl/spydrnet/files/11276302/Powerpoint.SpyDrNet.pdf)
 
 Our Solution
 SpyDrNet (high level overview)
+[SpyDrNet.pdf](https://github.com/byuccl/spydrnet/files/11276302/Powerpoint.SpyDrNet.pdf)
 
 SpyDrNet TMR (high level overview)
+[Spydrnet TMR.pdf](https://github.com/byuccl/spydrnet-tmr/files/11276168/Powerpoint.Spydrnet.TMR.pdf)
 
-In Depth - 
-[Powerpoint Spydrnet TMR.pdf](https://github.com/byuccl/spydrnet-tmr/files/11276165/Powerpoint.Spydrnet.TMR.pdf)
 
 Details of anything and everything in SpyDrNet and SpyDrNet TMR
 
