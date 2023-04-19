@@ -21,7 +21,7 @@ SpyDrNet (high level overview)
 [SpyDrNet.pdf](https://github.com/byuccl/spydrnet/files/11276302/Powerpoint.SpyDrNet.pdf)
 
 SpyDrNet TMR (high level overview)
-[Spydrnet TMR.pdf](https://github.com/byuccl/spydrnet-tmr/files/11276168/Powerpoint.Spydrnet.TMR.pdf)
+[SpyDrNet TMR.pdf](https://github.com/byuccl/spydrnet-tmr/files/11276168/Powerpoint.Spydrnet.TMR.pdf)
 
 
 Details of anything and everything in SpyDrNet and SpyDrNet TMR
