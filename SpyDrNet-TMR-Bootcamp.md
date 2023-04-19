@@ -18,7 +18,7 @@ FPGA background (structure, netlists)
 This presentation was made to demonstrate the uses of SpyDrNet and focuses specifically on SpyDrNet TMR.
 [Spydrnet TMR.pdf](https://github.com/byuccl/spydrnet-tmr/files/11276168/Powerpoint.Spydrnet.TMR.pdf)
 
-A version that focuses on SpyDrNet as a whole can be found here[SpyDrNet.pdf](https://github.com/byuccl/spydrnet/files/11276302/Powerpoint.SpyDrNet.pdf)
+A version that focuses on SpyDrNet as a whole can be found here [SpyDrNet.pdf](https://github.com/byuccl/spydrnet/files/11276302/Powerpoint.SpyDrNet.pdf)
 
 Our Solution
 SpyDrNet (high level overview)
