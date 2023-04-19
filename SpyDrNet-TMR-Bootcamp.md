@@ -6,17 +6,16 @@ This wiki is to help those new to SpyDrNet get familiar with SpyDrNet TMR and it
 
 TMR stands for Triple Modular Redundancy. TMR takes a netlist and creates 2 copies of the original netlist. The TMR instances in the netlist  follow the convention of instance_name_TMR_(0, 1, or 2).
 
-
+FPGA background (structure, netlists)
 
 Motivation/Background of project
 
 **Problem**
 
-radiation causing faults. Solution: TMR
+radiation causing faults. 
 
-FPGA background (structure, netlists)
+**Solution TMR**
 
-Our Solution
 SpyDrNet (high level overview)
 [SpyDrNet.pdf](https://github.com/byuccl/spydrnet/files/11276302/Powerpoint.SpyDrNet.pdf)
 
