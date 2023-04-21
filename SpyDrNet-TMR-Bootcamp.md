@@ -16,7 +16,7 @@ One solution to help reduce the amount of incorrect outputs from a FPGA design i
 
 This is a high level presentation explaining [SpyDrNet TMR](https://github.com/byuccl/spydrnet-tmr/files/11276168/Powerpoint.Spydrnet.TMR.pdf)
 
-## Specifics on How TMR Works
+## How TMR Works
 
 * First, non-TMR Netlist is parsed in and uniquified (to make sure all of the instances in the netlist are unique).
 * Next, Instances and Ports to be triplicated are determined by the user.
