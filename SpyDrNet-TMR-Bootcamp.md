@@ -1,6 +1,6 @@
 # SpyDrNet TMR 
 
-For ease of use TMR is used, but it stands for Triple Modular Redundancy.
+For ease of use the acronym TMR is used: it stands for Triple Modular Redundancy.
 
 [SpyDrNet TMR](https://byuccl.github.io/spydrnet-tmr/docs/stable/index.html) is an extension of [SpyDrNet](https://byuccl.github.io/spydrnet/docs/stable/index.html)
 
@@ -8,13 +8,21 @@ For ease of use TMR is used, but it stands for Triple Modular Redundancy.
 
 **Problem**
 
-Radiation, usually in space, can cause faults, i.e. bit flips. Bit flips pose a problem as they can cause FPGA designs to fail giving an incorrect output.
+Radiation, usually in space, can cause faults, i.e. bit flips in FPGA designs. These bit flips pose a problem as they can cause the FPGA designs to fail, giving an incorrect output.
 
 **Solution TMR**
 
-The solution to help reduce incorrect outputs from a FPGA design TMR. 
+One solution to help reduce the amount of incorrect outputs from a FPGA design is TMR.
 
 This is a high level presentation explaining [SpyDrNet TMR](https://github.com/byuccl/spydrnet-tmr/files/11276168/Powerpoint.Spydrnet.TMR.pdf)
+
+## Specifics on How TMR Works
+
+* First, non-TMR Netlist is parsed in and uniquified (to make sure all of the instances in the netlist are unique).
+* Next, Instances and Ports to be triplicated are determined by the user.
+* Then the original design is copied 3x, so there are now 3 copies of the design.
+  * Everything that was copied now has either: (TMR_0, TMR_1, or TMR_2) following the original name.
+* Finally, the Netlist is composed connecting the 3 copies of the design together.
 
 ## Getting started with TMR
 
