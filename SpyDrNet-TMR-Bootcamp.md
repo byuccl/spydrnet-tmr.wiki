@@ -1,35 +1,30 @@
-This wiki is to help those new to SpyDrNet get familiar with SpyDrNet TMR and its functions.
+# SpyDrNet TMR 
+
+For ease of use TMR is used, but it stands for Triple Modular Redundancy.
 
 [SpyDrNet TMR](https://byuccl.github.io/spydrnet-tmr/docs/stable/index.html) is an extension of [SpyDrNet](https://byuccl.github.io/spydrnet/docs/stable/index.html)
 
-**Background**
-
-TMR stands for Triple Modular Redundancy. TMR takes a netlist and creates 2 copies of the original netlist. The TMR instances in the netlist  follow the convention of instance_name_TMR_(0, 1, or 2).
-
-FPGA background (structure, netlists)
-
-Motivation/Background of project
+## Motivation/Background of TMR project
 
 **Problem**
 
-radiation causing faults. 
+Radiation, usually in space, can cause faults, i.e. bit flips. Bit flips pose a problem as they can cause FPGA designs to fail giving an incorrect output.
 
 **Solution TMR**
 
-SpyDrNet (high level overview)
-[SpyDrNet.pdf](https://github.com/byuccl/spydrnet/files/11276302/Powerpoint.SpyDrNet.pdf)
+The solution to help reduce incorrect outputs from a FPGA design TMR. 
 
-SpyDrNet TMR (high level overview)
-[SpyDrNet TMR.pdf](https://github.com/byuccl/spydrnet-tmr/files/11276168/Powerpoint.Spydrnet.TMR.pdf)
+This is a high level presentation explaining [SpyDrNet TMR](https://github.com/byuccl/spydrnet-tmr/files/11276168/Powerpoint.Spydrnet.TMR.pdf)
 
+## Getting started with TMR
 
-Details of anything and everything in SpyDrNet and SpyDrNet TMR
+* Read over the [documentation](https://byuccl.github.io/spydrnet-tmr/docs/stable/index.html)
+* Work through the basic [TMR walkthrough](https://byuccl.github.io/spydrnet-tmr/docs/stable/walkthrough/basic_vivado/index.html)
+* Work through additional [examples](https://byuccl.github.io/spydrnet-tmr/docs/stable/auto_examples/index.html)
 
-**To get started**
+## Adding to Bootcamp
 
-* Look at the [tutorial](https://byuccl.github.io/spydrnet-tmr/docs/stable/tutorial.html)
-
-* Work through the [TMR Walkthrough](https://byuccl.github.io/spydrnet-tmr/docs/stable/walkthrough/index.html)
+* After working through all of this, if you have any suggestions/ideas on how to make this bootcamp better, please edit the page directly or open an issue!
 
 
 
